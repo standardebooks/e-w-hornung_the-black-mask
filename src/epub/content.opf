@@ -72,6 +72,7 @@
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber">Judith Boss</dc:contributor>
 		<meta property="file-as" refines="#transcriber">Boss, Judith</meta>
+		<meta property="schema:alternateName" refines="#transcriber">Judy Boss</meta>
 		<meta property="role" refines="#transcriber" scheme="marc:relators">trc</meta>
 		<dc:contributor id="markup-editor">Al Haines</dc:contributor>
 		<meta property="file-as" refines="#markup-editor">Haines, Al</meta>
